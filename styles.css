@@ -50,7 +50,7 @@ a { color: var(--blue); }
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 0; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--green-dark); font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.1rem; }
-.brand img { border-radius: 50%; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.brand img { border-radius: 50%; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
 .nav { display: flex; align-items: center; gap: 20px; }
 .nav a { text-decoration: none; color: var(--ink); font-weight: 600; font-size: 0.95rem; }
 .nav a:hover { color: var(--green); }
