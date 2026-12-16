@@ -148,3 +148,11 @@ td { font-weight: 700; color: var(--green-dark); }
   .steps, .contact-grid { grid-template-columns: 1fr; }
   .badge { flex-direction: column; text-align: center; }
 }
+
+/* Phone numbers and values line */
+.values { font-weight: 700; color: var(--blue); font-size: .95rem; }
+.phones { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+.phones a { color: var(--white); text-decoration: none; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); padding: 10px 18px; border-radius: 999px; font-size: 1rem; }
+.phones a:hover { background: rgba(255,255,255,.18); }
+.phones strong { color: var(--gold); margin-right: 6px; }
+.apps { margin: 14px 0 0; color: #dfeadb; font-size: .95rem; }
