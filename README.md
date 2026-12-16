@@ -4,7 +4,7 @@ The website for Priscilla A. Sevilla's SRRV business. It is a plain website made
 
 - `index.html` has all the words on the page.
 - `styles.css` has the colors and layout.
-- `images/logo.png` is the logo.
+- `images/logo.svg` is the logo (`images/logo.png` is a copy for link previews).
 
 ## Putting the site online (free, with GitHub Pages)
 
@@ -33,10 +33,12 @@ A domain costs about US$10 to $15 a year. Porkbun, Cloudflare and Namecheap all 
 
 You can edit right on github.com: open `index.html`, click the pencil icon, change the text, then click **Commit changes**.
 
+- **FAQ:** in `index.html`, find `<!-- FAQ`. Each question is a `<details>` block; copy one to add a question. (The same questions are also listed near the top inside `FAQPage` for Google; update both if you change them.)
+- **Quick message form:** it needs no account. It opens WhatsApp or email with the visitor's message already typed. The number and email it uses are at the bottom of `index.html` under `EDIT ME`.
 - **Contact details:** search the file for `EDIT ME`. Each spot says what to put there.
 - **Prices and SRRV rules:** these are in the section that starts with `<!-- SRRV OVERVIEW -->`. Check them against [pra.gov.ph/srrvisa](https://www.pra.gov.ph/srrvisa) now and then, since the PRA can change them.
 - **Accreditation:** the number and expiry date appear near `TRUST STRIP` and in the footer. Update them when the accreditation is renewed (it is valid until October 26, 2027).
-- **Logo:** replace `images/logo.png` with a new file of the same name. A square image at least 256 by 256 pixels works best.
+- **Logo:** replace `images/logo.svg` and `images/logo.png` with new files of the same names.
 - **Colors:** change the color codes at the top of `styles.css`.
 
 Please never put a photo of the PRA ID card, a birthdate, TIN or signature on the site.
